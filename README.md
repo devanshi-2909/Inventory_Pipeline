@@ -42,9 +42,3 @@ A data engineering project that manages product inventory and sales using Python
 1. Install dependencies: `pip install -r requirements.txt`
 2. Set your MySQL password: `$env:MYSQL_PASSWORD="your_password"`
 3. Run the application: `python inventory.py`
-
-## Dashboard
-
-The dashboard shows key inventory metrics, stock levels, and sales performance in a single view.
-
-![Sales Chart](sales_chart.png)
