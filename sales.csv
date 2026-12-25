@@ -1,0 +1,4 @@
+sale_id,product,quantity,total_amount,sale_date
+1,Mouse,5,2495.00,2026-12-25
+2,Keyboard,2,2598.00,2026-12-25
+3,Mouse,2,998.00,2026-12-25

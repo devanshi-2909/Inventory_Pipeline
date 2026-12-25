@@ -1,0 +1,10 @@
+
+Movement_ID,Product_ID,Supplier_ID,Type,Quantity
+1,101,S1,IN,20
+2,102,S2,OUT,5
+3,103,S3,IN,15
+4,104,S1,OUT,10
+5,105,S4,IN,8
+6,106,S2,OUT,5
+7,107,S3,IN,10
+8,108,S4,OUT,5
